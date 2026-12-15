@@ -1,6 +1,8 @@
 # Please see the documentation for all configuration options:
 # https://docs.github.com/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
 
+# Each ecosystem's updates arrive as one grouped pull request per week.
+
 version: 2
 updates:
   - package-ecosystem: "github-actions"
@@ -9,6 +11,10 @@ updates:
       interval: "weekly"
     labels:
       - "dependencies"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
 
   - package-ecosystem: "composer"
     directory: "/"
@@ -16,3 +22,19 @@ updates:
       interval: "weekly"
     labels:
       - "dependencies"
+    groups:
+      composer:
+        patterns:
+          - "*"
+
+  # Docs site (VitePress) dependencies.
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    labels:
+      - "dependencies"
+    groups:
+      docs:
+        patterns:
+          - "*"

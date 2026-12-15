@@ -14,3 +14,11 @@
 /CLAUDE.md          export-ignore
 /AGENTS.md          export-ignore
 /AGENTS_PACKAGE.md  export-ignore
+/.scratch           export-ignore
+/art                export-ignore
+/docs               export-ignore
+/CONTEXT.md         export-ignore
+/moat.toml          export-ignore
+/package.json       export-ignore
+/pnpm-lock.yaml     export-ignore
+/testbench.yaml     export-ignore
