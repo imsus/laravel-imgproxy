@@ -5,6 +5,15 @@ description: Install Laravel imgproxy, publish the configuration, and set your e
 
 # Installation
 
+## Requirements
+
+| Package | Laravel | PHP | Status |
+| ------- | ------- | --- | ------ |
+| 2.x | 13 | ^8.4 | Supported: bug and security fixes |
+| 1.x | 10–12 | ^8.2 | Frozen: no releases or fixes of any kind |
+
+Each package major supports one Laravel major. When a new Laravel major ships, it gets a new package major, and the previous one freezes ([ADR 0003](https://github.com/imsus/laravel-imgproxy/blob/main/docs/adr/0003-latest-laravel-major-only.md)). On Laravel 10–12, v1 still installs with `composer require imsus/laravel-imgproxy:^1.0`, but it gets no fixes. See [Upgrading from 1.x](./upgrading).
+
 ## Install the Package
 
 Install the package via Composer:

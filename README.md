@@ -21,6 +21,15 @@ imgproxy integration for Laravel. Generate signed, processed image URLs with an 
 - Laravel 13
 - An imgproxy server (v4 recommended; the option segments target the v4 processing docs)
 
+### Supported versions
+
+| Package | Laravel | PHP | Status |
+| ------- | ------- | --- | ------ |
+| 2.x | 13 | ^8.4 | Supported: bug and security fixes |
+| 1.x | 10–12 | ^8.2 | Frozen: no releases or fixes of any kind |
+
+Each package major supports one Laravel major. When a new Laravel major ships, it gets a new package major, and the previous one freezes ([ADR 0003](docs/adr/0003-latest-laravel-major-only.md)).
+
 ## Installation
 
 You can install the package via Composer:
@@ -29,7 +38,7 @@ You can install the package via Composer:
 composer require imsus/laravel-imgproxy:^2.0
 ```
 
-> **Using 1.x?** v1 stays available. Pin `^1.0` to keep the last 1.x release, or `1.x-dev` for the maintenance branch. v1 requires PHP ^8.2 and Laravel 10–12; v2 requires PHP ^8.4 and Laravel 13. The v1 source lives on the [`1.x` branch](https://github.com/imsus/laravel-imgproxy/tree/1.x), and its Packagist versions remain published. Migrating? See [UPGRADING](UPGRADING.md).
+> **On Laravel 10–12?** v2 needs Laravel 13. v1 still installs (`composer require imsus/laravel-imgproxy:^1.0`), but it is frozen: it gets no bug or security fixes. Its source stays on the [`v1` branch](https://github.com/imsus/laravel-imgproxy/tree/v1). To use v2, upgrade to Laravel 13, then follow [UPGRADING](UPGRADING.md).
 
 Publish the configuration file:
 
