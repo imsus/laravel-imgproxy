@@ -30,7 +30,7 @@ This repository is a Laravel package. Keep the package focused, idiomatic, and e
 
 ### Issue tracker
 
-Issues and specs live as markdown files under `.scratch/<feature-slug>/`. See `docs/agents/issue-tracker.md`.
+Specs and tickets live as markdown files under `.scratch/<feature-slug>/`; GitHub Issues is only for user reports. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
@@ -38,4 +38,20 @@ Five canonical roles, label strings equal to their names (`needs-triage`, `needs
 
 ### Domain docs
 
-Single-context layout: one `CONTEXT.md` + `docs/adr/` at the repo root, created lazily by `/domain-modeling`. See `docs/agents/domain.md`.
+Single-context layout: one `GLOSSARY.md` + `docs/adr/` at the repo root. See `docs/agents/domain.md`.
+
+### Issue fields
+
+`Key: value` lines in the `.scratch/` files: `Status:` fixed per kind, `Blocked by:` inferred; skill-default templates. See `docs/agents/issue-fields.md`.
+
+### Pull requests
+
+Repo PR template, no reviewers, assigned to the author, label from the release-note categories; `main` takes changes only through PRs. See `docs/agents/pull-requests.md`.
+
+### Implementation
+
+One implementer at a time, in this checkout; no worktrees. See `docs/agents/implementation.md`.
+
+### Verification
+
+None: example tests only. See `docs/agents/verification.md`.
