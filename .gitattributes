@@ -17,7 +17,7 @@
 /.scratch           export-ignore
 /art                export-ignore
 /docs               export-ignore
-/CONTEXT.md         export-ignore
+/GLOSSARY.md        export-ignore
 /moat.toml          export-ignore
 /package.json       export-ignore
 /pnpm-lock.yaml     export-ignore
