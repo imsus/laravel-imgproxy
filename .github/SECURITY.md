@@ -6,15 +6,14 @@ can fix the issue and coordinate disclosure with you before it is public.
 
 ## Supported Versions
 
-We provide security fixes for the latest major release.
+We provide security fixes for the latest major release only. Each package major supports one Laravel major; when a new Laravel major ships, it gets a new package major and the previous one freezes.
 
-| Version | Supported |
-|---------|-----------|
-| 2.x     | ✅         |
-| 1.x     | ❌         |
+| Package | Laravel | PHP | Status |
+| ------- | ------- | --- | ------ |
+| 2.x | 13 | ^8.4 | Supported: bug and security fixes |
+| 1.x | 10–12 | ^8.2 | Frozen: no releases or fixes of any kind |
 
-Users on an older major version should upgrade to the latest patch of the
-supported release.
+On 1.x? Upgrade to Laravel 13 and v2. See the [upgrade guide](https://imsus.github.io/laravel-imgproxy/guide/upgrading).
 
 ## Reporting a Vulnerability
 
