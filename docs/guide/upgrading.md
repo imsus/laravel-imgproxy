@@ -5,7 +5,7 @@ description: Migrate v1 call sites to the 2.0.0 API.
 
 # Upgrading from 1.x
 
-v1 is still published on Packagist (`composer require imsus/laravel-imgproxy:^1.0`). Its source lives on the [`1.x` branch](https://github.com/imsus/laravel-imgproxy/tree/1.x), and the [v1 documentation is frozen](/1.x/guide/getting-started).
+v1 is still published on Packagist (`composer require imsus/laravel-imgproxy:^1.0`), but it is frozen: no bug or security fixes. Its source lives on the [`v1` branch](https://github.com/imsus/laravel-imgproxy/tree/v1), and the [v1 documentation is frozen](/1.x/guide/getting-started). v2 requires Laravel 13 and PHP ^8.4, so upgrade Laravel first.
 
 2.0.0 is a ground-up rewrite. There is no v1 API compatibility layer, so most v1 call sites need changes. The package now targets PHP ^8.4 and Laravel 13 only, and covers the imgproxy v4 option surface with short option segments.
 

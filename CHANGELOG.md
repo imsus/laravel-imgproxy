@@ -1,5 +1,16 @@
 # Release Notes
 
+## [v2.2.1](https://github.com/imsus/laravel-imgproxy/compare/v2.2.0...v2.2.1)
+
+### Bug Fixes
+
+- `composer.json` now requires `illuminate/console`, `illuminate/filesystem`, and `illuminate/view` (^13.0) directly. The package's commands, storage support, and Blade components use them, but until now they only arrived through `laravel/framework`.
+
+### Documentation
+
+- New supported-versions table in the README, the security policy, and the installation guide: 2.x supports Laravel 13 on PHP ^8.4; 1.x (Laravel 10–12) is frozen and gets no fixes. ADR 0003 records the policy: each package major supports one Laravel major.
+- Fixed links to the v1 source, which now point at the `v1` branch.
+
 ## [v2.2.0](https://github.com/imsus/laravel-imgproxy/compare/v2.1.0...v2.2.0)
 
 ### Enhancements
