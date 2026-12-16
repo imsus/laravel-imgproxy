@@ -1,13 +1,23 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
     "name": "imsus/laravel-imgproxy",
-    "description": "imgproxy integration for Laravel",
+    "description": "Generate signed imgproxy URLs in Laravel to resize, crop and transform images on the fly",
     "keywords": [
         "laravel",
-        "imsus",
-        "laravel-imgproxy"
+        "imgproxy",
+        "laravel-imgproxy",
+        "image",
+        "image-processing",
+        "resize",
+        "thumbnail",
+        "signed-url"
     ],
-    "homepage": "https://github.com/imsus/laravel-imgproxy",
+    "homepage": "https://imsus.github.io/laravel-imgproxy/",
+    "support": {
+        "issues": "https://github.com/imsus/laravel-imgproxy/issues",
+        "source": "https://github.com/imsus/laravel-imgproxy",
+        "docs": "https://imsus.github.io/laravel-imgproxy/"
+    },
     "license": "MIT",
     "authors": [
         {
@@ -18,8 +28,11 @@
     ],
     "require": {
         "php": "^8.4",
+        "illuminate/console": "^13.0",
+        "illuminate/filesystem": "^13.0",
         "illuminate/http": "^13.0",
-        "illuminate/support": "^13.0"
+        "illuminate/support": "^13.0",
+        "illuminate/view": "^13.0"
     },
     "require-dev": {
         "larastan/larastan": "^3.16",

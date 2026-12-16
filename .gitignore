@@ -19,7 +19,6 @@ composer.lock
 /.claude
 /CLAUDE.md
 /skills-lock.json
-/docs/agents
 
 # Docs site
 /node_modules
